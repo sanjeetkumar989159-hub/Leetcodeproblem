@@ -188,6 +188,7 @@
 | ------- |
 | [0175-combine-two-tables](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0176-second-highest-salary) |
+| [0178-rank-scores](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0178-rank-scores) |
 | [0182-duplicate-emails](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0196-delete-duplicate-emails) |
