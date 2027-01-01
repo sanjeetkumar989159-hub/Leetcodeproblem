@@ -197,6 +197,7 @@
 | [0577-employee-bonus](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0595-big-countries) |
+| [0596-classes-with-at-least-5-students](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0596-classes-with-at-least-5-students) |
 | [0619-biggest-single-number](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/0619-biggest-single-number) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/sanjeetkumar989159-hub/Leetcodeproblem/tree/master/1068-product-sales-analysis-i) |
